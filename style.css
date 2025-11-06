@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  background: linear-gradient(135deg, #071501, #3f1301);
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 5%;
+  box-sizing: border-box;
+}
+
+.container {
+  background: rgb(6, 19, 4);
+  padding: 2.5rem;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  width: 90%;
+  max-width: 400px;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  color: #fbf4f4;
+  font-size: 1.8rem;
+}
+
+#display {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #dfd9d9;
+  margin-bottom: 1.5rem;
+  word-wrap: break-word;
+}
+
+.buttons button {
+  border: none;
+  background: #081b2c;
+  color: rgb(229, 201, 201);
+  font-size: 1rem;
+  padding: 0.7rem 1.2rem;
+  border-radius: 10px;
+  margin: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s;
+  width: 30%;
+  min-width: 80px;
+}
+
+.buttons button:hover {
+  background: #418b9f;
+  transform: scale(1.05);
+}
+
+#pauseBtn {
+  background: #1b0f03;
+}
+
+#pauseBtn:hover {
+  background: #885c31;
+}
+
+#resetBtn {
+  background: #310505;
+}
+
+#resetBtn:hover {
+  background: #9e212b;
+}
+
+/* 📱 Responsive tweaks for small devices */
+@media (max-width: 500px) {
+  .container {
+    padding: 2rem;
+    width: 95%;
+  }
+
+  #display {
+    font-size: 2.5rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .buttons button {
+    font-size: 0.9rem;
+    padding: 0.6rem 1rem;
+    width: 32%;
+  }
+}
